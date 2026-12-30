@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T20:46:06.968Z",
+  "title": "Design System: CoinScope",
+  "extensions": {
+    "colorMeta": {
+      "lime": {
+        "role": "primary",
+        "displayName": "Scope lime",
+        "canonical": "#C2F970",
+        "tonalRamp": [
+          "oklch(15% 0.038 127.8)",
+          "oklch(26% 0.065 127.8)",
+          "oklch(38% 0.097 127.8)",
+          "oklch(49% 0.122 127.8)",
+          "oklch(61% 0.158 127.8)",
+          "oklch(72% 0.163 127.8)",
+          "oklch(84% 0.109 127.8)",
+          "oklch(95% 0.047 127.8)"
+        ]
+      },
+      "lime-ink": {
+        "role": "primary",
+        "displayName": "Lime ink",
+        "canonical": "#18200D",
+        "tonalRamp": [
+          "oklch(15% 0.009 127.7)",
+          "oklch(26% 0.017 127.7)",
+          "oklch(38% 0.024 127.7)",
+          "oklch(49% 0.031 127.7)",
+          "oklch(61% 0.036 127.7)",
+          "oklch(72% 0.033 127.7)",
+          "oklch(84% 0.022 127.7)",
+          "oklch(95% 0.010 127.7)"
+        ]
+      },
+      "lime-hover": {
+        "role": "primary",
+        "displayName": "Lime hover",
+        "canonical": "#D8FFA2",
+        "tonalRamp": [
+          "oklch(15% 0.030 127.1)",
+          "oklch(26% 0.058 127.1)",
+          "oklch(38% 0.085 127.1)",
+          "oklch(49% 0.108 127.1)",
+          "oklch(61% 0.125 127.1)",
+          "oklch(72% 0.116 127.1)",
+          "oklch(84% 0.078 127.1)",
+          "oklch(95% 0.034 127.1)"
+        ]
+      },
+      "lilac": {
+        "role": "secondary",
+        "displayName": "Chart lilac",
+        "canonical": "#A99BFA",
+        "tonalRamp": [
+          "oklch(15% 0.032 289.4)",
+          "oklch(26% 0.062 289.4)",
+          "oklch(38% 0.092 289.4)",
+          "oklch(49% 0.116 289.4)",
+          "oklch(61% 0.135 289.4)",
+          "oklch(72% 0.126 289.4)",
+          "oklch(84% 0.084 289.4)",
+          "oklch(95% 0.024 289.4)"
+        ]
+      },
+      "ink-canvas": {
+        "role": "neutral",
+        "displayName": "Ink canvas",
+        "canonical": "#0C0E11",
+        "tonalRamp": [
+          "oklch(15% 0.002 258.4)",
+          "oklch(26% 0.003 258.4)",
+          "oklch(38% 0.005 258.4)",
+          "oklch(49% 0.006 258.4)",
+          "oklch(61% 0.007 258.4)",
+          "oklch(72% 0.007 258.4)",
+          "oklch(84% 0.004 258.4)",
+          "oklch(95% 0.002 258.4)"
+        ]
+      },
+      "ink-surface": {
+        "role": "neutral",
+        "displayName": "Ink surface",
+        "canonical": "#14171C",
+        "tonalRamp": [
+          "oklch(15% 0.003 260.7)",
+          "oklch(26% 0.005 260.7)",
+          "oklch(38% 0.007 260.7)",
+          "oklch(49% 0.009 260.7)",
+          "oklch(61% 0.011 260.7)",
+          "oklch(72% 0.010 260.7)",
+          "oklch(84% 0.007 260.7)",
+          "oklch(95% 0.003 260.7)"
+        ]
+      },
+      "ink-raised": {
+        "role": "neutral",
+        "displayName": "Raised ink",
+        "canonical": "#181C22",
+        "tonalRamp": [
+          "oklch(15% 0.003 258.4)",
+          "oklch(26% 0.006 258.4)",
+          "oklch(38% 0.009 258.4)",
+          "oklch(49% 0.011 258.4)",
+          "oklch(61% 0.013 258.4)",
+          "oklch(72% 0.012 258.4)",
+          "oklch(84% 0.008 258.4)",
+          "oklch(95% 0.004 258.4)"
+        ]
+      },
+      "ink-border": {
+        "role": "neutral",
+        "displayName": "Ink hairline",
+        "canonical": "#252932",
+        "tonalRamp": [
+          "oklch(15% 0.004 266.3)",
+          "oklch(26% 0.008 266.3)",
+          "oklch(38% 0.012 266.3)",
+          "oklch(49% 0.015 266.3)",
+          "oklch(61% 0.018 266.3)",
+          "oklch(72% 0.016 266.3)",
+          "oklch(84% 0.011 266.3)",
+          "oklch(95% 0.005 266.3)"
+        ]
+      },
+      "ink-hover": {
+        "role": "neutral",
+        "displayName": "Ink hover",
+        "canonical": "#22272E",
+        "tonalRamp": [
+          "oklch(15% 0.004 256.8)",
+          "oklch(26% 0.007 256.8)",
+          "oklch(38% 0.010 256.8)",
+          "oklch(49% 0.013 256.8)",
+          "oklch(61% 0.015 256.8)",
+          "oklch(72% 0.014 256.8)",
+          "oklch(84% 0.009 256.8)",
+          "oklch(95% 0.004 256.8)"
+        ]
+      },
+      "ink-text": {
+        "role": "neutral",
+        "displayName": "Ink text",
+        "canonical": "#F4F5F7",
+        "tonalRamp": [
+          "oklch(15% 0.001 264.5)",
+          "oklch(26% 0.001 264.5)",
+          "oklch(38% 0.002 264.5)",
+          "oklch(49% 0.002 264.5)",
+          "oklch(61% 0.003 264.5)",
+          "oklch(72% 0.003 264.5)",
+          "oklch(84% 0.002 264.5)",
+          "oklch(95% 0.001 264.5)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted ink text",
+        "canonical": "#A0A7B2",
+        "tonalRamp": [
+          "oklch(15% 0.004 259.4)",
+          "oklch(26% 0.008 259.4)",
+          "oklch(38% 0.012 259.4)",
+          "oklch(49% 0.015 259.4)",
+          "oklch(61% 0.018 259.4)",
+          "oklch(72% 0.017 259.4)",
+          "oklch(84% 0.011 259.4)",
+          "oklch(95% 0.005 259.4)"
+        ]
+      },
+      "paper-canvas": {
+        "role": "neutral",
+        "displayName": "Paper canvas",
+        "canonical": "#F5F6F8",
+        "tonalRamp": [
+          "oklch(15% 0.001 264.5)",
+          "oklch(26% 0.001 264.5)",
+          "oklch(38% 0.002 264.5)",
+          "oklch(49% 0.002 264.5)",
+          "oklch(61% 0.003 264.5)",
+          "oklch(72% 0.003 264.5)",
+          "oklch(84% 0.002 264.5)",
+          "oklch(95% 0.001 264.5)"
+        ]
+      },
+      "paper-surface": {
+        "role": "neutral",
+        "displayName": "Paper surface",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(38% 0.000 0.0)",
+          "oklch(49% 0.000 0.0)",
+          "oklch(61% 0.000 0.0)",
+          "oklch(72% 0.000 0.0)",
+          "oklch(84% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      },
+      "paper-border": {
+        "role": "neutral",
+        "displayName": "Paper hairline",
+        "canonical": "#DCE0E6",
+        "tonalRamp": [
+          "oklch(15% 0.002 258.3)",
+          "oklch(26% 0.004 258.3)",
+          "oklch(38% 0.006 258.3)",
+          "oklch(49% 0.008 258.3)",
+          "oklch(61% 0.009 258.3)",
+          "oklch(72% 0.009 258.3)",
+          "oklch(84% 0.006 258.3)",
+          "oklch(95% 0.002 258.3)"
+        ]
+      },
+      "paper-text": {
+        "role": "neutral",
+        "displayName": "Paper text",
+        "canonical": "#171C23",
+        "tonalRamp": [
+          "oklch(15% 0.004 256.8)",
+          "oklch(26% 0.007 256.8)",
+          "oklch(38% 0.011 256.8)",
+          "oklch(49% 0.013 256.8)",
+          "oklch(61% 0.016 256.8)",
+          "oklch(72% 0.015 256.8)",
+          "oklch(84% 0.010 256.8)",
+          "oklch(95% 0.004 256.8)"
+        ]
+      },
+      "paper-chart": {
+        "role": "primary",
+        "displayName": "Paper chart green",
+        "canonical": "#477500",
+        "tonalRamp": [
+          "oklch(15% 0.034 131.4)",
+          "oklch(26% 0.064 131.4)",
+          "oklch(38% 0.095 131.4)",
+          "oklch(49% 0.120 131.4)",
+          "oklch(61% 0.140 131.4)",
+          "oklch(72% 0.130 131.4)",
+          "oklch(84% 0.087 131.4)",
+          "oklch(95% 0.038 131.4)"
+        ]
+      },
+      "paper-lilac": {
+        "role": "secondary",
+        "displayName": "Paper chart lilac",
+        "canonical": "#6652BA",
+        "tonalRamp": [
+          "oklch(15% 0.038 288.4)",
+          "oklch(26% 0.072 288.4)",
+          "oklch(38% 0.107 288.4)",
+          "oklch(49% 0.135 288.4)",
+          "oklch(61% 0.157 288.4)",
+          "oklch(72% 0.146 288.4)",
+          "oklch(84% 0.079 288.4)",
+          "oklch(95% 0.025 288.4)"
+        ]
+      },
+      "gain-dark": {
+        "role": "tertiary",
+        "displayName": "Dark gain",
+        "canonical": "#48DDA7",
+        "tonalRamp": [
+          "oklch(15% 0.029 164.7)",
+          "oklch(26% 0.050 164.7)",
+          "oklch(38% 0.073 164.7)",
+          "oklch(49% 0.103 164.7)",
+          "oklch(61% 0.120 164.7)",
+          "oklch(72% 0.137 164.7)",
+          "oklch(84% 0.092 164.7)",
+          "oklch(95% 0.040 164.7)"
+        ]
+      },
+      "gain-dark-fill": {
+        "role": "tertiary",
+        "displayName": "Dark gain fill",
+        "canonical": "#17352B",
+        "tonalRamp": [
+          "oklch(15% 0.010 169.6)",
+          "oklch(26% 0.019 169.6)",
+          "oklch(38% 0.028 169.6)",
+          "oklch(49% 0.035 169.6)",
+          "oklch(61% 0.041 169.6)",
+          "oklch(72% 0.038 169.6)",
+          "oklch(84% 0.025 169.6)",
+          "oklch(95% 0.011 169.6)"
+        ]
+      },
+      "gain-light": {
+        "role": "tertiary",
+        "displayName": "Light gain",
+        "canonical": "#06704F",
+        "tonalRamp": [
+          "oklch(15% 0.024 164.1)",
+          "oklch(26% 0.047 164.1)",
+          "oklch(38% 0.069 164.1)",
+          "oklch(49% 0.087 164.1)",
+          "oklch(61% 0.101 164.1)",
+          "oklch(72% 0.094 164.1)",
+          "oklch(84% 0.063 164.1)",
+          "oklch(95% 0.027 164.1)"
+        ]
+      },
+      "loss-dark": {
+        "role": "tertiary",
+        "displayName": "Dark loss",
+        "canonical": "#FB8585",
+        "tonalRamp": [
+          "oklch(15% 0.035 21.1)",
+          "oklch(26% 0.066 21.1)",
+          "oklch(38% 0.098 21.1)",
+          "oklch(49% 0.124 21.1)",
+          "oklch(61% 0.144 21.1)",
+          "oklch(72% 0.134 21.1)",
+          "oklch(84% 0.080 21.1)",
+          "oklch(95% 0.023 21.1)"
+        ]
+      },
+      "loss-light": {
+        "role": "tertiary",
+        "displayName": "Light loss",
+        "canonical": "#A23940",
+        "tonalRamp": [
+          "oklch(15% 0.033 19.9)",
+          "oklch(26% 0.064 19.9)",
+          "oklch(38% 0.094 19.9)",
+          "oklch(49% 0.119 19.9)",
+          "oklch(61% 0.139 19.9)",
+          "oklch(72% 0.129 19.9)",
+          "oklch(84% 0.086 19.9)",
+          "oklch(95% 0.025 19.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Landing hero headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Workspace page headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Panel headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Interface copy and general labels."
+      },
+      "quote": {
+        "displayName": "Price quote",
+        "purpose": "Selected price in the workspace history panel."
+      }
+    },
+    "shadows": [
+      {
+        "name": "optical-preview",
+        "value": "0 24px 56px #0a150ca6",
+        "purpose": "Lift the chart instrument above its optical linework."
+      },
+      {
+        "name": "search-dialog",
+        "value": "0 18px 55px #080b12a8",
+        "purpose": "Lift the focused search dialog above its scrim."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.22, 1, .36, 1)",
+        "purpose": "Ease the preview entrance and gauge changes."
+      },
+      {
+        "name": "control-color",
+        "value": ".18s",
+        "purpose": "Transition control background, text and border colors."
+      },
+      {
+        "name": "gauge-fill",
+        "value": ".56s",
+        "purpose": "Animate the dominance gauge stroke."
+      },
+      {
+        "name": "instrument-enter",
+        "value": ".68s",
+        "purpose": "Reveal the optical preview on entry."
+      },
+      {
+        "name": "reduced-motion",
+        "value": ".01ms",
+        "purpose": "Reduce CSS animation and transition duration when requested by the system."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "market-volume",
+        "value": "1190px"
+      },
+      {
+        "name": "sidebar-rail",
+        "value": "1010px"
+      },
+      {
+        "name": "bento-stack",
+        "value": "830px"
+      },
+      {
+        "name": "mobile-layout",
+        "value": "680px"
+      },
+      {
+        "name": "compact-mobile",
+        "value": "390px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The lime action used to enter the market workspace.",
+      "html": "<button type=\"button\" class=\"ds-button-primary\">Explore markets</button>",
+      "css": ".ds-button-primary { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 42px; padding: 0 17px; color: var(--accent-ink, #18200D); background: var(--accent, #C2F970); border: 1px solid transparent; border-radius: 9px; font: 570 14px/1.15 var(--font-geist-sans, Arial, sans-serif); cursor: pointer; transition: background-color .18s, color .18s, border-color .18s; } .ds-button-primary:hover, .ds-button-primary:active { background: #D8FFA2; } .ds-button-primary:focus-visible { outline: 2px solid var(--ring, #C2F970); outline-offset: 4px; } .ds-button-primary:disabled { opacity: .44; cursor: default; }"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A quiet supporting action in the interface.",
+      "html": "<button type=\"button\" class=\"ds-button-secondary\">Add to watchlist</button>",
+      "css": ".ds-button-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 42px; padding: 0 17px; color: var(--text, #F4F5F7); background: var(--surface, #14171C); border: 1px solid var(--border, #252932); border-radius: 9px; font: 570 14px/1.15 var(--font-geist-sans, Arial, sans-serif); cursor: pointer; transition: background-color .18s, color .18s, border-color .18s; } .ds-button-secondary:hover, .ds-button-secondary:active { background: var(--hover, #22272E); } .ds-button-secondary:focus-visible { outline: 2px solid var(--ring, #C2F970); outline-offset: 4px; } .ds-button-secondary:disabled { opacity: .44; cursor: default; }"
+    },
+    {
+      "name": "Table search",
+      "kind": "input",
+      "refersTo": "table-search",
+      "description": "An inset filter for market rows.",
+      "html": "<label class=\"ds-table-search\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/></svg><input class=\"ds-table-search-input\" aria-label=\"Search coins\" placeholder=\"Search coins\"></label>",
+      "css": ".ds-table-search { display: inline-flex; align-items: center; gap: 7px; background: var(--bg, #0C0E11); border: 1px solid var(--border, #252932); border-radius: 8px; color: var(--muted, #A0A7B2); min-height: 37px; padding: 0 9px; } .ds-table-search:focus-within { border-color: var(--ring, #C2F970); } .ds-table-search-input { border: 0; background: transparent; outline: none; color: var(--text, #F4F5F7); width: 142px; max-width: 100%; font: 12px var(--font-geist-sans, Arial, sans-serif); } .ds-table-search-input::placeholder { color: var(--muted, #A0A7B2); opacity: 1; }"
+    },
+    {
+      "name": "Current workspace link",
+      "kind": "nav",
+      "refersTo": "sidebar-link-current",
+      "description": "The current view uses the card surface and a chart-colored icon.",
+      "html": "<a class=\"ds-sidebar-link\" href=\"/markets\" aria-current=\"page\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 14l4-4 4 3 5-6\"/></svg><span>Markets</span></a>",
+      "css": ".ds-sidebar-link { display: inline-flex; gap: 11px; align-items: center; min-height: 42px; border-radius: 8px; color: var(--muted, #A0A7B2); padding: 0 11px; border: 1px solid transparent; font: 14px/1.5 var(--font-geist-sans, Arial, sans-serif); text-decoration: none; } .ds-sidebar-link:hover, .ds-sidebar-link:active, .ds-sidebar-link[aria-current] { color: var(--text, #F4F5F7); background: var(--surface, #14171C); } .ds-sidebar-link[aria-current] { border-color: var(--border, #252932); } .ds-sidebar-link[aria-current] svg { color: var(--chart, #C2F970); } .ds-sidebar-link:focus-visible { outline: 2px solid var(--ring, #C2F970); outline-offset: 4px; }"
+    },
+    {
+      "name": "Gain badge",
+      "kind": "chip",
+      "refersTo": "change-gain",
+      "description": "Signed movement and its timeframe are visible together.",
+      "html": "<span class=\"ds-change\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg>+2.43% <span class=\"ds-period\">24h</span></span>",
+      "css": ".ds-change { display: inline-flex; gap: 4px; align-items: center; white-space: nowrap; font: 12px/1.5 var(--font-geist-mono, \"Courier New\", monospace); font-variant-numeric: tabular-nums; padding: 4px 7px; border-radius: 5px; background: var(--up-bg, #17352B); color: var(--up, #48DDA7); } .ds-period { margin-left: 3px; opacity: .86; font-family: var(--font-geist-sans, Arial, sans-serif); }"
+    },
+    {
+      "name": "Market statistic card",
+      "kind": "card",
+      "refersTo": "market-card",
+      "description": "A compact market metric uses a muted label above a tabular value.",
+      "html": "<section class=\"ds-stat\"><h2 class=\"ds-stat-title\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 14l4-4 4 3 5-6\"/></svg>Market cap</h2><div class=\"ds-stat-data\"><strong class=\"ds-stat-value\">$2.62T</strong><span class=\"ds-stat-change\">+1.27%</span></div></section>",
+      "css": ".ds-stat { box-sizing: border-box; min-width: 0; background: var(--surface, #14171C); color: var(--text, #F4F5F7); border: 1px solid var(--border, #252932); border-radius: 14px; font-family: var(--font-geist-sans, Arial, sans-serif); padding: 13px 14px; } .ds-stat-title { display: flex; align-items: center; gap: 7px; margin: 0; line-height: 1.3; letter-spacing: -.015em; font-weight: 500; font-size: 12px; color: var(--muted, #A0A7B2); } .ds-stat-title svg { color: var(--chart, #C2F970); } .ds-stat-data { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 8px; margin-top: 7px; } .ds-stat-value, .ds-stat-change { font-family: var(--font-geist-mono, \"Courier New\", monospace); font-variant-numeric: tabular-nums; } .ds-stat-value { font-size: clamp(18px, 1.8vw, 27px); font-weight: 600; letter-spacing: -.04em; } .ds-stat-change { color: var(--up, #48DDA7); font-size: 10px; }"
+    },
+    {
+      "name": "Price history panel",
+      "kind": "custom",
+      "refersTo": "price-panel",
+      "description": "The workspace centerpiece pairs the active quote, range control and plot.",
+      "html": "<section class=\"ds-price-panel\" aria-label=\"Bitcoin price history\"><div class=\"ds-price-top\"><div><strong class=\"ds-coin-name\">Bitcoin</strong><span class=\"ds-coin-pair\">BTC / USD</span></div><div class=\"ds-ranges\" role=\"group\" aria-label=\"Price chart time range\"> <button type=\"button\" class=\"ds-range\" aria-pressed=\"true\">24H</button> <button type=\"button\" class=\"ds-range\" aria-pressed=\"false\">7D</button> <button type=\"button\" class=\"ds-range\" aria-pressed=\"false\">30D</button></div></div><strong class=\"ds-quote\">$91,480.32</strong><svg class=\"ds-plot\" viewBox=\"0 0 300 96\" role=\"img\" aria-label=\"Illustrative rising price history\"><path class=\"ds-grid\" d=\"M0 16h300M0 48h300M0 80h300\"/><path class=\"ds-series\" d=\"m0 72 17-9 17 6 16-16 18 11 17-25 18 8 16-7 17 11 17-11 17 8 18-18 16 11 19-14 17 8 17-17 19 9 18-9\"/></svg></section>",
+      "css": ".ds-price-panel { box-sizing: border-box; min-width: 0; background: var(--surface, #14171C); color: var(--text, #F4F5F7); border: 1px solid var(--border, #252932); border-radius: 14px; font-family: var(--font-geist-sans, Arial, sans-serif); padding: 15px 16px 12px; } .ds-price-top { display: flex; align-items: center; justify-content: space-between; gap: 9px; } .ds-coin-name { font-size: 15px; font-weight: 620; } .ds-coin-pair { display: block; font: 11px var(--font-geist-mono, \"Courier New\", monospace); color: var(--muted, #A0A7B2); } .ds-quote { display: block; margin: 7px 0 12px; font: 590 clamp(24px, 3vw, 38px)/1.2 var(--font-geist-mono, \"Courier New\", monospace); font-variant-numeric: tabular-nums; letter-spacing: -.04em; } .ds-ranges { display: inline-flex; gap: 2px; border: 1px solid var(--border, #252932); border-radius: 8px; padding: 3px; background: var(--bg, #0C0E11); } .ds-range { padding: 5px 8px; color: var(--muted, #A0A7B2); background: transparent; border: 0; border-radius: 5px; min-height: 30px; font: 11px var(--font-geist-sans, Arial, sans-serif); cursor: pointer; } .ds-range[aria-pressed=\"true\"] { background: var(--surface-2, #181C22); color: var(--chart, #C2F970); } .ds-range:hover, .ds-range:active { color: var(--text, #F4F5F7); } .ds-range:focus-visible { outline: 2px solid var(--ring, #C2F970); outline-offset: 4px; } .ds-plot { display: block; width: 100%; max-height: 155px; } .ds-grid { fill: none; stroke: var(--grid, #272C33); } .ds-series { fill: none; stroke: var(--chart, #C2F970); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "See the market clearly",
+    "overview": "CoinScope pairs an editorial landing page with a compact market workspace. The circular scope mark stays consistent from favicon to navigation. The landing page leads with a wide interactive price preview and optical linework. The workspace gives the selected history the largest span, with concise market context beside it.",
+    "keyCharacteristics": [
+      "Circular scope mark and optical linework.",
+      "A wide price preview on the landing page.",
+      "A compact workspace with the selected history in its largest panel."
+    ],
+    "rules": [],
+    "dos": [
+      "Do keep the selected history in the dominant chart span.",
+      "Do pair gain and loss color with a signed value."
+    ],
+    "donts": [
+      "Don't spread decorative highlights beyond the hero preview and selected dashboard data."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "8f82666e17e622798dfe09dc34ad5b84e20d92503e71e83422706da256ab207d"
+  }
+}
