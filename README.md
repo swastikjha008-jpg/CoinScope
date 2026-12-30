@@ -2,6 +2,17 @@
 
 See the market clearly. A Next.js cryptocurrency dashboard with historical price charts, market rankings, trending coins and a browser-local watchlist.
 
+## Screenshots
+
+| Markets dashboard | Daily Movers |
+| --- | --- |
+| [![Markets dashboard with a Bitcoin price chart and market statistics](docs/screenshots/markets-desktop.png)](docs/screenshots/markets-desktop.png) | [![Daily Movers ranking the largest 24-hour gains and losses](docs/screenshots/daily-movers-desktop.png)](docs/screenshots/daily-movers-desktop.png) |
+
+- **Landing page** · [Desktop](docs/screenshots/landing-desktop.png) · [Mobile](docs/screenshots/landing-mobile.png)
+- **Market views on mobile** · [Markets dashboard](docs/screenshots/markets-mobile.png) · [Daily Movers](docs/screenshots/daily-movers-mobile.png)
+- **Coin details and watchlist** · [Bitcoin details](docs/screenshots/bitcoin-details.png) · [Watchlist](docs/screenshots/watchlist.png)
+- **AI Research** · [Example answer](docs/screenshots/ai-research-example.png) · [Mobile](docs/screenshots/ai-research-mobile.png)
+
 ## Run locally
 
 Requires Node.js 20.9 or later and pnpm.
